@@ -1,0 +1,49 @@
+functionsDirectory = "C:\\Users\\tomik\\Documents\\Codex\\2026-04-30-okay-do-you-remember-the-hankshake\\cosmic-oracle\\netlify\\functions"
+functionsDirectoryOrigin = "config"
+redirectsOrigin = "config"
+plugins = []
+headers = []
+
+[build]
+publish = "C:\\Users\\tomik\\Documents\\Codex\\2026-04-30-okay-do-you-remember-the-hankshake\\cosmic-oracle\\dist"
+publishOrigin = "config"
+commandOrigin = "config"
+command = "npm run build"
+functions = "C:\\Users\\tomik\\Documents\\Codex\\2026-04-30-okay-do-you-remember-the-hankshake\\cosmic-oracle\\netlify\\functions"
+
+  [build.environment]
+
+  [build.processing]
+
+    [build.processing.css]
+
+    [build.processing.html]
+
+    [build.processing.images]
+
+    [build.processing.js]
+
+  [build.services]
+
+[dev]
+command = "npm run dev"
+targetPort = 5173
+port = 8888
+publish = "dist"
+framework = "#custom"
+
+[functions]
+
+  [functions."*"]
+
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
